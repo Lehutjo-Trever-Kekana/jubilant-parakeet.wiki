@@ -1,0 +1,5 @@
+![v](https://user-images.githubusercontent.com/126143452/221560754-4d72468d-1ab4-43e2-ae9c-eef003193545.png)
+[MYSELF.pdf](https://github.com/Lehutjo-Trever-Kekana/jubilant-parakeet/files/10839477/MYSELF.pdf)
+[The One.pdf](https://github.com/Lehutjo-Trever-Kekana/jubilant-parakeet/files/10839484/The.One.pdf)
+[WORDS.pdf](https://github.com/Lehutjo-Trever-Kekana/jubilant-parakeet/files/10839520/WORDS.pdf)
+![##](https://user-images.githubusercontent.com/126143452/221561988-255f7e7b-8864-4bcf-972e-d77ad67c3101.png)
